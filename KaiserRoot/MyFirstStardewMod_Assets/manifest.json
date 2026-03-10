@@ -1,0 +1,9 @@
+{
+  "Name": "MyFirstStardewMod - Assets",
+  "Author": "KaiserFranzIV",
+  "Version": "1.0.0",
+  "UniqueID": "KaiserFranzIV.MyFirstStardewMod.CP",
+  "ContentPackFor": {
+    "UniqueID": "Pathoschild.ContentPatcher"
+  }
+}

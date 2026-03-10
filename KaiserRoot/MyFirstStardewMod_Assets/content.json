@@ -1,0 +1,132 @@
+{
+  "Format": "2.0.0",
+  "Changes": [
+    {
+      "Action": "EditData",
+      "Target": "Data/Tools",
+      "Entries": {
+        "KaiserFranzIV.MegaHoe": {
+          "ClassName": "Hoe",
+          "Name": "Mega Goldene Hacke",
+          "DisplayName": "Mega Goldene Hacke",
+          "Description": "Bearbeitet ein 7x7 Feld.",
+          "Texture": "KaiserFranzIV.Mod/ToolSprite",
+          "MenuSpriteIndex": 0,
+          "UpgradeLevel": 0,
+          "StaminaCost": 2,
+          "ConventionalUpgradeFrom": null,
+          "CanBeLostOnDeath": false
+        }
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "Entries": {
+        "KaiserFranz.KaiserRoot_Fruit": {
+          "Name": "Kaiser-Wurzel",
+          "DisplayName": "Kaiser-Wurzel",
+          "Description": "Eine goldene Wurzel, die bei Verzehr Energie komplett wiederherstellt.",
+          "Type": "Basic",
+          "Category": -75,
+          "Price": 10000,
+          "Edibility": 10000,
+          "Texture": "KaiserFranz.Mod/FruitTexture"
+        },
+        "KaiserFranz.KaiserRoot_Seeds": {
+          "Name": "Kaiser-Samen",
+          "DisplayName": "Kaiser-Samen",
+          "Description": "Die Samen einer majestätischen Wurzel.",
+          "Type": "Seeds",
+          "Category": -74,
+          "Price": 100,
+          "Texture": "KaiserFranz.Mod/SeedTexture"
+        }
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Crops",
+      "Entries": {
+        "KaiserFranz.KaiserRoot_Seeds": { 
+          "Seasons": [ "spring", "summer", "fall" ],
+          "DaysInPhase": [ 1, 2, 2, 3 ],
+          "HarvestItemId": "(O)KaiserFranz.KaiserRoot_Fruit",
+          "Texture": "KaiserFranz.Mod/CropTexture",
+          "SpriteIndex": 0
+        }
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "Entries": {
+        "KaiserFranz.KaiserEintopf": {
+          "Name": "Kaiser-Eintopf",
+          "DisplayName": "Kaiser-Eintopf",
+          "Description": "Ein majestätischer Eintopf aus der Kaiser-Wurzel.",
+          "Type": "Cooking",
+          "Category": -7, 
+          "Price": 15000,
+          "Edibility": 100000,
+          "Texture": "KaiserFranz.Mod/CookingTexture",
+          "SpriteIndex": 0
+        }
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/CookingRecipes",
+      "Entries": {
+        "Kaiser-Eintopf": "KaiserFranz.KaiserRoot_Fruit 1/25 5/KaiserFranz.KaiserEintopf/default/Kaiser-Eintopf"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Shops",
+      "TargetField": [ "SeedShop", "Items" ],
+      "Entries": {
+        "KaiserFranz.KaiserRoot_Seeds": {
+          "ItemId": "(O)KaiserFranz.KaiserRoot_Seeds",
+          "Stack": 1,
+          "Price": 100
+        }
+      }
+    },
+    {
+      "Action": "Load",
+      "Target": "KaiserFranzIV.Mod/ToolSprite",
+      "FromFile": "assets/golden_hoe.png"
+    },
+    {
+      "Action": "Load",
+      "Target": "KaiserFranz.Mod/CropTexture",
+      "FromFile": "assets/kaiser_crop.png"
+    },
+    {
+      "Action": "Load",
+      "Target": "KaiserFranz.Mod/SeedTexture",
+      "FromFile": "assets/kaiser_seeds.png"
+    },
+    {
+      "Action": "Load",
+      "Target": "KaiserFranz.Mod/FruitTexture",
+      "FromFile": "assets/kaiser_fruit.png"
+    },
+    {
+      "Action": "Load",
+      "Target": "KaiserFranz.Mod/CookingTexture",
+      "FromFile": "assets/Kaisertopf.png"
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters/Player",
+      "TargetField": [ "DefaultItems" ],
+      "Entries": {
+        "KaiserFranzIV.Starter": {
+          "ItemId": "(T)KaiserFranzIV.MegaHoe"
+        }
+      }
+    }
+  ]
+}

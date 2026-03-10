@@ -1,0 +1,7 @@
+{
+  "Name": "MyFirstStardewMod",
+  "Author": "KaiserFranzIV",
+  "Version": "1.0.0",
+  "UniqueID": "KaiserFranzIV.MyFirstStardewMod",
+  "EntryDll": "MyFirstStardewMod.dll"
+}
